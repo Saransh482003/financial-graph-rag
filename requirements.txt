@@ -1,0 +1,6 @@
+langchain-text-splitters
+langchain
+langchain-core
+langchain-openai
+dotenv
+neo4j
